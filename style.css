@@ -227,6 +227,24 @@ ul {
     margin-top: 22px;
 }
 
+.video-contenedor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 1.2rem 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
 /* PIE DE PÁGINA */
 .footer {
     padding: 28px 4%;
